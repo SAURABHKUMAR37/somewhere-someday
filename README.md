@@ -40,6 +40,16 @@ somewhere-someday/
 2. Open the project folder.
 3. Open index.html in your browser.
 
+## Image Credits
+
+Destination photographs are sourced from Unsplash.
+
+Website: https://unsplash.com/
+
+Images are used under the Unsplash License.
+
+
+
 ## Author
 
 Saurabh Kumar
