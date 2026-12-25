@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Somewhere Someday | Travel Wishlist</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Somewhere Someday</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#destinations">Explore</a>
+            <a href="#wishlist">My Wishlist</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Somewhere, Someday.</h1>
+
+        <p>
+            Discover beautiful places around the world and save the destinations
+            you dream of visiting.
+        </p>
+    </section>
+
+
+    <!-- Destinations Section -->
+    <main id="destinations">
+
+        <h2>Explore Destinations</h2>
+
+        <!-- Search Bar -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search destinations..."
+            aria-label="Search destinations"
+        >
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn" data-category="All">All</button>
+            <button class="filter-btn" data-category="Beach">Beach</button>
+            <button class="filter-btn" data-category="Mountain">Mountain</button>
+            <button class="filter-btn" data-category="City">City</button>
+            <button class="filter-btn" data-category="Nature">Nature</button>
+        </div>
+
+
+        <!-- Destination Cards -->
+        <div class="destination-container">
+
+            <!-- Destination 1 -->
+            <div class="destination-card" data-category="Beach">
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                    alt="Beautiful beach with blue ocean"
+                >
+
+                <h3>Maldives</h3>
+                <p class="country">Maldives, Asia</p>
+                <p class="category">Beach</p>
+                <p>Beautiful beaches and clear blue water.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 2 -->
+            <div class="destination-card" data-category="Mountain">
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                    alt="Beautiful mountain landscape"
+                >
+
+                <h3>Switzerland</h3>
+                <p class="country">Switzerland, Europe</p>
+                <p class="category">Mountain</p>
+                <p>Explore beautiful mountains and peaceful valleys.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 3 -->
+            <div class="destination-card" data-category="City">
+                <img
+                    src="https://images.unsplash.com/photo-1519501025264-65ba15a82390"
+                    alt="New York city skyline"
+                >
+
+                <h3>New York</h3>
+                <p class="country">USA, North America</p>
+                <p class="category">City</p>
+                <p>Experience the vibrant city life and famous landmarks.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 4 -->
+            <div class="destination-card" data-category="Nature">
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+                    alt="Beautiful green natural landscape"
+                >
+
+                <h3>Bali</h3>
+                <p class="country">Indonesia, Asia</p>
+                <p class="category">Nature</p>
+                <p>Enjoy beautiful nature, beaches and green landscapes.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 5 -->
+            <div class="destination-card" data-category="City">
+                <img
+                    src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+                    alt="Beautiful Italian coastal city"
+                >
+
+                <h3>Venice</h3>
+                <p class="country">Italy, Europe</p>
+                <p class="category">City</p>
+                <p>Discover romantic canals and beautiful old buildings.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 6 -->
+            <div class="destination-card" data-category="Mountain">
+                <img
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+                    alt="Snow-covered mountain peaks"
+                >
+
+                <h3>Manali</h3>
+                <p class="country">India, Asia</p>
+                <p class="category">Mountain</p>
+                <p>Enjoy snow-covered mountains and peaceful valleys.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 7 -->
+            <div class="destination-card" data-category="Beach">
+                <img
+                    src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+                    alt="Tropical beach with clear water"
+                >
+
+                <h3>Bora Bora</h3>
+                <p class="country">French Polynesia, Oceania</p>
+                <p class="category">Beach</p>
+                <p>Relax near turquoise water and beautiful tropical beaches.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 8 -->
+            <div class="destination-card" data-category="Mountain">
+                <img
+                    src="https://images.unsplash.com/photo-1464278533981-50106e6176b1"
+                    alt="Mountain landscape in Nepal"
+                >
+
+                <h3>Pokhara</h3>
+                <p class="country">Nepal, Asia</p>
+                <p class="category">Mountain</p>
+                <p>Explore peaceful lakes and amazing Himalayan mountain views.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 9 -->
+            <div class="destination-card" data-category="City">
+                <img
+                    src="https://images.unsplash.com/photo-1548013146-72479768bada"
+                    alt="Taj Mahal in Agra"
+                >
+
+                <h3>Agra</h3>
+                <p class="country">India, Asia</p>
+                <p class="category">City</p>
+                <p>Discover the famous Taj Mahal and India's rich history.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+
+            <!-- Destination 10 -->
+            <div class="destination-card" data-category="Nature">
+                <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+                    alt="Beautiful green forest"
+                >
+
+                <h3>Amazon Rainforest</h3>
+                <p class="country">Brazil, South America</p>
+                <p class="category">Nature</p>
+                <p>Discover amazing wildlife and beautiful green forests.</p>
+
+                <button class="wishlist-btn">Add to Wishlist</button>
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- Wishlist Section -->
+    <section id="wishlist">
+
+        <h2>My Travel Wishlist</h2>
+
+        <!-- Saved destinations will appear here -->
+        <div id="wishlist-container"></div>
+
+    </section>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
